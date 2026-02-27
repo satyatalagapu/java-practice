@@ -10,7 +10,7 @@ public class FactorialRecursion {
         }
 
         // Recursive Call
-        return n * factorial(n - 1);
+        return factorial(n - 1) * n;
     }
 
     public static void main(String[] args) {
